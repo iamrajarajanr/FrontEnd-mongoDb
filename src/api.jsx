@@ -10,10 +10,10 @@ api.interceptors.request.use((config) => {
   return config;
 });
 
+
+
 api.interceptors.response.use((res) => {
   console.log(res.data);
   return res;
 });
 export default api;
-
-
